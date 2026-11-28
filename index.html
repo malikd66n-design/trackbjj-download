@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Track BJJ - Download</title>
+
+  <style>
+    body {
+      background: #080808;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 70px 20px;
+    }
+    h1 { font-size: 36px; }
+    p { color: #aaa; }
+    a {
+      display: block;
+      background: #168cff;
+      color: white;
+      padding: 16px;
+      margin: 15px auto;
+      max-width: 260px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+
+  <script>
+    const ua = navigator.userAgent;
+    const isApple =
+      /iPhone|iPad|iPod/i.test(ua) ||
+      (navigator.platform === "MacIntel" &&
+       navigator.maxTouchPoints > 1);
+
+    const isAndroid = /Android/i.test(ua);
+
+    if (isApple) {
+      window.location.replace(
+        "https://apps.apple.com/au/app/track-bjj/id6805764078"
+      );
+    } else if (isAndroid) {
+      window.location.replace(
+        "https://play.google.com/store/apps/details?id=com.base6a5d6ab703fd5861209e414b.app"
+      );
+    }
+  </script>
+</head>
+
+<body>
+  <h1>Track BJJ</h1>
+  <p>Track your progress. Improve your BJJ.</p>
+  <p>Choose your download:</p>
+
+  <a href="https://apps.apple.com/au/app/track-bjj/id6805764078">
+    Download on the App Store
+  </a>
+
+  <a href="https://play.google.com/store/apps/details?id=com.base6a5d6ab703fd5861209e414b.app">
+    Get it on Google Play
+  </a>
+</body>
+</html>
